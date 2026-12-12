@@ -2,11 +2,6 @@
 
 <img src="./banner.jpg" alt="Andreca Garcia Banner" width="100%" />
 
-<br/>
-
-[![LinkedIn](HTTP_FIXimg.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](HTTP_https://linkedin.com)
-[![YouTube](HTTP_FIXimg.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](HTTP_https://youtube.com)
-
 <h3>Robotics & Mechanical Engineering</h3>
 
 <p>
@@ -14,15 +9,34 @@
   Building manipulator kinematics, trajectory planning, and industrial workcell simulations in MATLAB, CoppeliaSim, and Viam.
 </p>
 
+<p>
+  <a href="https://linkedin.com"><strong>LinkedIn</strong></a>
+  &nbsp;&nbsp;&bull;&nbsp;&nbsp;
+  <a href="https://youtube.com"><strong>YouTube</strong></a>
+</p>
+
 <hr/>
 
 ### Tech Stack & Tools
 
-<img src="HTTP_FIXskillicons.dev/icons?i=matlab,py,c,cpp,linux,git,github,vscode&theme=dark" alt="Tech Stack" />
-
-<br/>
-
-`CoppeliaSim` &bull; `Viam Robotics` &bull; `SolidWorks (CSWA)` &bull; `Lua` &bull; `Arduino` &bull; `Forward/Inverse Kinematics`
+<table>
+  <tr>
+    <td align="center" width="140"><strong>Simulation</strong></td>
+    <td><code>CoppeliaSim</code> &nbsp; <code>Viam Robotics</code> &nbsp; <code>MATLAB</code></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Languages</strong></td>
+    <td><code>Python</code> &nbsp; <code>C++</code> &nbsp; <code>C</code> &nbsp; <code>Lua</code> &nbsp; <code>MATLAB</code></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>CAD & Hardware</strong></td>
+    <td><code>SolidWorks (CSWA)</code> &nbsp; <code>Arduino</code> &nbsp; <code>3D Printing</code></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Workflow</strong></td>
+    <td><code>Linux</code> &nbsp; <code>Git</code> &nbsp; <code>GitHub</code> &nbsp; <code>VS Code</code></td>
+  </tr>
+</table>
 
 <hr/>
 
@@ -54,16 +68,5 @@
     </td>
   </tr>
 </table>
-
-<hr/>
-
-### GitHub Stats
-
-<img height="165" src="HTTP_FIXgithub-readme-stats.vercel.app/api?username=Andreca-Garcia&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-<img height="165" src="HTTP_FIXgithub-readme-stats.vercel.app/api/top-langs/?username=Andreca-Garcia&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-<br/>
-
-<img src="HTTP_https://demolab.com" alt="Streak Stats" />
 
 </div>
