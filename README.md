@@ -40,6 +40,12 @@
 
 <hr/>
 
+### Engineering Focus & Toolchain
+
+<img src="./stats.jpg" alt="Engineering Focus and Toolchain" width="100%" />
+
+</div>
+
 ### Featured Robotics & Capstone Work
 
 <table>
@@ -83,8 +89,3 @@
 
 <hr/>
 
-### Engineering Focus & Toolchain
-
-<img src="./stats.jpg" alt="Engineering Focus and Toolchain" width="100%" />
-
-</div>
