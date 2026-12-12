@@ -74,9 +74,9 @@
       Leading a 4-person Robotics Club team integrating flex-sensor glove inputs and forearm EMG signal processing to actuate a custom 3D-printed robotic hand.
     </td>
     <td width="50%" valign="top">
-      <strong>Autonomous Mail Delivery Robot</strong><br/>
-      <code>Embedded C++</code> <code>CAD</code> <code>Sensors</code><br/><br/>
-      Led a 4-person team through mechanical fabrication, color-sensor navigation, system debugging, and Preliminary Design Review (PDR) delivery.
+      <strong>SolidWorks CAD & Rapid Prototyping</strong><br/>
+      <code>SolidWorks (CSWA)</code> <code>3D Printing</code> <code>Mechanical Design</code><br/><br/>
+      Teaching Assistant for university CAD courses and Certified SolidWorks Associate, designing complex multi-part assemblies, custom mechanical parts, and functional 3D-printed builds.
     </td>
   </tr>
 </table>
